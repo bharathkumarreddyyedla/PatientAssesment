@@ -1,5 +1,11 @@
 @import "tailwindcss";
 
+/* Reset page defaults to avoid unexpected horizontal scroll */
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
